@@ -24,7 +24,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/9CAkadvD3ejZQn4bI">
+  <a href="https://share.google/2xOFXSpmuSppSys8W">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-1E3A8A?style=for-the-badge&logo=google&labelColor=1C1917&color=6EE7B7" alt="Open the Guide" />
   </a>
 </div>
@@ -189,7 +189,7 @@ Show offline fallback.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/9CAkadvD3ejZQn4bI">
+  <a href="https://share.google/2xOFXSpmuSppSys8W">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-1E3A8A?style=for-the-badge&logo=google&labelColor=1C1917&color=6EE7B7" alt="Start the Guide" />
   </a>
 </div>
@@ -310,7 +310,7 @@ Yes — starts from layout.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/9CAkadvD3ejZQn4bI">
+  <a href="https://share.google/2xOFXSpmuSppSys8W">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-1E3A8A?style=for-the-badge&logo=google&labelColor=1C1917&color=6EE7B7" alt="Open the Guide" />
   </a>
 </div>
